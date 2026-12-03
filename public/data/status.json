@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:46:30.231780Z",
+  "generated_at": "2026-12-03T06:47:54.467648Z",
   "pipeline_version": "1.0.0",
   "overall": {
     "hawk_score": 64.6,
@@ -21,7 +21,7 @@
       "weight": 0.25,
       "polarity": 1,
       "data_date": "2026-07-01",
-      "staleness_days": 154,
+      "staleness_days": 155,
       "confidence": "HIGH",
       "interpretation": "Inflation above long-run average",
       "history": [
@@ -52,7 +52,7 @@
       "weight": 0.15,
       "polarity": 1,
       "data_date": "2026-07-01",
-      "staleness_days": 154,
+      "staleness_days": 155,
       "confidence": "HIGH",
       "interpretation": "Wage growth above long-run average",
       "history": [
@@ -83,7 +83,7 @@
       "weight": 0.15,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -29,
+      "staleness_days": -28,
       "confidence": "HIGH",
       "interpretation": "Labour market looser than historical average",
       "history": [
@@ -114,7 +114,7 @@
       "weight": 0.1,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -29,
+      "staleness_days": -28,
       "confidence": "HIGH",
       "interpretation": "Consumer spending near trend",
       "history": [
@@ -145,7 +145,7 @@
       "weight": 0.05,
       "polarity": 1,
       "data_date": "2026-09-30",
-      "staleness_days": 63,
+      "staleness_days": 64,
       "confidence": "HIGH",
       "interpretation": "Building approvals near trend",
       "history": [
@@ -176,7 +176,7 @@
       "weight": 0.15,
       "polarity": 1,
       "data_date": "2026-02-28",
-      "staleness_days": 277,
+      "staleness_days": 278,
       "confidence": "LOW",
       "interpretation": "Housing prices well above trend",
       "history": [
@@ -209,7 +209,7 @@
       "weight": 0.05,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -29,
+      "staleness_days": -28,
       "confidence": "LOW",
       "interpretation": "Capacity utilisation near long-run average",
       "history": [
@@ -247,21 +247,21 @@
   "asx_futures": {
     "current_rate": 4.85,
     "next_meeting": "2027-02-02",
-    "implied_rate": 4.86,
+    "implied_rate": 4.85,
     "probabilities": {
       "cut": 0.0,
       "hold": 100.0,
       "hike": 0.0
     },
     "direction": "hold",
-    "data_date": "2026-12-02",
+    "data_date": "2026-12-03",
     "staleness_days": 0,
     "meetings": [
       {
         "meeting_date": "2027-02-02",
         "meeting_date_label": "2 Feb 2027",
-        "implied_rate": 4.86,
-        "change_bp": 0.5,
+        "implied_rate": 4.85,
+        "change_bp": 0.0,
         "probability_cut": 0.0,
         "probability_hold": 100.0,
         "probability_hike": 0.0
@@ -269,8 +269,8 @@
       {
         "meeting_date": "2027-03-02",
         "meeting_date_label": "2 Mar 2027",
-        "implied_rate": 4.84,
-        "change_bp": -0.5,
+        "implied_rate": 4.85,
+        "change_bp": 0.0,
         "probability_cut": 0.0,
         "probability_hold": 100.0,
         "probability_hike": 0.0
@@ -278,8 +278,8 @@
       {
         "meeting_date": "2027-04-06",
         "meeting_date_label": "6 Apr 2027",
-        "implied_rate": 4.84,
-        "change_bp": -1.0,
+        "implied_rate": 4.83,
+        "change_bp": -1.5,
         "probability_cut": 0.0,
         "probability_hold": 100.0,
         "probability_hike": 0.0
@@ -288,9 +288,9 @@
         "meeting_date": "2027-05-04",
         "meeting_date_label": "4 May 2027",
         "implied_rate": 4.78,
-        "change_bp": -7.0,
-        "probability_cut": 28.0,
-        "probability_hold": 72.0,
+        "change_bp": -7.5,
+        "probability_cut": 30.0,
+        "probability_hold": 70.0,
         "probability_hike": 0.0
       }
     ]
