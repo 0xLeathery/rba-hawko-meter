@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:24:48.474306Z",
+  "generated_at": "2026-12-14T06:53:59.500171Z",
   "pipeline_version": "1.0.0",
   "overall": {
     "hawk_score": 64.6,
@@ -247,21 +247,21 @@
   "asx_futures": {
     "current_rate": 4.85,
     "next_meeting": "2027-02-02",
-    "implied_rate": 4.84,
+    "implied_rate": 4.83,
     "probabilities": {
       "cut": 0.0,
       "hold": 100.0,
       "hike": 0.0
     },
     "direction": "hold",
-    "data_date": "2026-12-11",
-    "staleness_days": 3,
+    "data_date": "2026-12-14",
+    "staleness_days": 0,
     "meetings": [
       {
         "meeting_date": "2027-02-02",
         "meeting_date_label": "2 Feb 2027",
-        "implied_rate": 4.84,
-        "change_bp": -1.0,
+        "implied_rate": 4.83,
+        "change_bp": -2.5,
         "probability_cut": 0.0,
         "probability_hold": 100.0,
         "probability_hike": 0.0
@@ -269,8 +269,8 @@
       {
         "meeting_date": "2027-03-02",
         "meeting_date_label": "2 Mar 2027",
-        "implied_rate": 4.82,
-        "change_bp": -3.0,
+        "implied_rate": 4.81,
+        "change_bp": -4.0,
         "probability_cut": 0.0,
         "probability_hold": 100.0,
         "probability_hike": 0.0
@@ -278,19 +278,19 @@
       {
         "meeting_date": "2027-04-06",
         "meeting_date_label": "6 Apr 2027",
-        "implied_rate": 4.78,
-        "change_bp": -7.5,
-        "probability_cut": 30.0,
-        "probability_hold": 70.0,
+        "implied_rate": 4.77,
+        "change_bp": -8.0,
+        "probability_cut": 32.0,
+        "probability_hold": 68.0,
         "probability_hike": 0.0
       },
       {
         "meeting_date": "2027-05-04",
         "meeting_date_label": "4 May 2027",
-        "implied_rate": 4.71,
-        "change_bp": -14.5,
-        "probability_cut": 58.0,
-        "probability_hold": 42.0,
+        "implied_rate": 4.69,
+        "change_bp": -16.0,
+        "probability_cut": 64.0,
+        "probability_hold": 36.0,
         "probability_hike": 0.0
       }
     ]
