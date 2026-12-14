@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:42:02.964838Z",
+  "generated_at": "2026-12-14T02:24:48.474306Z",
   "pipeline_version": "1.0.0",
   "overall": {
     "hawk_score": 64.6,
@@ -21,7 +21,7 @@
       "weight": 0.25,
       "polarity": 1,
       "data_date": "2026-07-01",
-      "staleness_days": 163,
+      "staleness_days": 166,
       "confidence": "HIGH",
       "interpretation": "Inflation above long-run average",
       "history": [
@@ -52,7 +52,7 @@
       "weight": 0.15,
       "polarity": 1,
       "data_date": "2026-07-01",
-      "staleness_days": 163,
+      "staleness_days": 166,
       "confidence": "HIGH",
       "interpretation": "Wage growth above long-run average",
       "history": [
@@ -83,7 +83,7 @@
       "weight": 0.15,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -20,
+      "staleness_days": -17,
       "confidence": "HIGH",
       "interpretation": "Labour market looser than historical average",
       "history": [
@@ -114,7 +114,7 @@
       "weight": 0.1,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -20,
+      "staleness_days": -17,
       "confidence": "HIGH",
       "interpretation": "Consumer spending near trend",
       "history": [
@@ -145,7 +145,7 @@
       "weight": 0.05,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -20,
+      "staleness_days": -17,
       "confidence": "HIGH",
       "interpretation": "Building approvals near trend",
       "history": [
@@ -162,9 +162,9 @@
         51.9,
         51.0
       ],
-      "previous_value": 51.5,
-      "delta": -0.5,
-      "delta_direction": "down"
+      "previous_value": 51.0,
+      "delta": 0.0,
+      "delta_direction": "unchanged"
     },
     "housing": {
       "value": 100.0,
@@ -176,7 +176,7 @@
       "weight": 0.15,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -20,
+      "staleness_days": -17,
       "confidence": "LOW",
       "interpretation": "Housing prices well above trend",
       "history": [
@@ -209,7 +209,7 @@
       "weight": 0.05,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -20,
+      "staleness_days": -17,
       "confidence": "LOW",
       "interpretation": "Capacity utilisation near long-run average",
       "history": [
@@ -255,7 +255,7 @@
     },
     "direction": "hold",
     "data_date": "2026-12-11",
-    "staleness_days": 0,
+    "staleness_days": 3,
     "meetings": [
       {
         "meeting_date": "2027-02-02",
