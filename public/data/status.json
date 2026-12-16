@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:42:31.096078Z",
+  "generated_at": "2026-12-16T06:31:41.322817Z",
   "pipeline_version": "1.0.0",
   "overall": {
     "hawk_score": 64.6,
@@ -21,7 +21,7 @@
       "weight": 0.25,
       "polarity": 1,
       "data_date": "2026-07-01",
-      "staleness_days": 167,
+      "staleness_days": 168,
       "confidence": "HIGH",
       "interpretation": "Inflation above long-run average",
       "history": [
@@ -52,7 +52,7 @@
       "weight": 0.15,
       "polarity": 1,
       "data_date": "2026-07-01",
-      "staleness_days": 167,
+      "staleness_days": 168,
       "confidence": "HIGH",
       "interpretation": "Wage growth above long-run average",
       "history": [
@@ -83,7 +83,7 @@
       "weight": 0.15,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -16,
+      "staleness_days": -15,
       "confidence": "HIGH",
       "interpretation": "Labour market looser than historical average",
       "history": [
@@ -114,7 +114,7 @@
       "weight": 0.1,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -16,
+      "staleness_days": -15,
       "confidence": "HIGH",
       "interpretation": "Consumer spending near trend",
       "history": [
@@ -145,7 +145,7 @@
       "weight": 0.05,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -16,
+      "staleness_days": -15,
       "confidence": "HIGH",
       "interpretation": "Building approvals near trend",
       "history": [
@@ -176,7 +176,7 @@
       "weight": 0.15,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -16,
+      "staleness_days": -15,
       "confidence": "LOW",
       "interpretation": "Housing prices well above trend",
       "history": [
@@ -209,7 +209,7 @@
       "weight": 0.05,
       "polarity": 1,
       "data_date": "2026-12-31",
-      "staleness_days": -16,
+      "staleness_days": -15,
       "confidence": "LOW",
       "interpretation": "Capacity utilisation near long-run average",
       "history": [
@@ -254,14 +254,14 @@
       "hike": 0.0
     },
     "direction": "hold",
-    "data_date": "2026-12-15",
+    "data_date": "2026-12-16",
     "staleness_days": 0,
     "meetings": [
       {
         "meeting_date": "2027-02-02",
         "meeting_date_label": "2 Feb 2027",
         "implied_rate": 4.83,
-        "change_bp": -1.5,
+        "change_bp": -2.0,
         "probability_cut": 0.0,
         "probability_hold": 100.0,
         "probability_hike": 0.0
@@ -288,9 +288,9 @@
         "meeting_date": "2027-05-04",
         "meeting_date_label": "4 May 2027",
         "implied_rate": 4.67,
-        "change_bp": -17.5,
-        "probability_cut": 70.0,
-        "probability_hold": 30.0,
+        "change_bp": -18.0,
+        "probability_cut": 72.0,
+        "probability_hold": 28.0,
         "probability_hike": 0.0
       }
     ]
